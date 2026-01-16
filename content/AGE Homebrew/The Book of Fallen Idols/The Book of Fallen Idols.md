@@ -1,0 +1,1 @@
+![[fallenidols.png|center]]
